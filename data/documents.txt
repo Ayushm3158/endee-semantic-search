@@ -1,0 +1,5 @@
+Endee is a high-performance vector database written in C++.
+Vector databases are used for semantic search and retrieval.
+Semantic search finds meaning, not just keywords.
+Retrieval Augmented Generation improves LLM responses.
+Embeddings convert text into numerical vectors.
